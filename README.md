@@ -61,14 +61,9 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 
 ---
 
-## GitHub Stats
+## Activity
 
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=PrahaladVK&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrahaladVK&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
+![PrahaladVK's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=PrahaladVK&theme=github-compact&hide_border=true)
 
 ---
 
