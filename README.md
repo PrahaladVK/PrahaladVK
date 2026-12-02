@@ -33,6 +33,7 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 - **[GridSentry](https://github.com/PrahaladVK/GridSentry)** — my capstone. Forecasts a building's electricity use with a GRU + XGBoost ensemble and flags anomalies with an autoencoder.
 - **[Hoax Detection System](https://github.com/PrahaladVK/Hoax-Detection-System)** — a fine-tuned DistilRoBERTa model plus a rule-based score for spotting fake or misleading news.
 - **[URL Categorizer](https://github.com/PrahaladVK/url_categorizer)** — checks URLs against live malware blocklists and falls back to a zero-shot transformer for unknown sites.
+- **[Family Basket](https://github.com/PrahaladVK/family-basket)** — a shared family grocery list on Firebase and Cloudflare Workers, with tested Firestore security rules and encrypted push notifications. Its cloud setup is written in Terraform in **[family-basket-infra](https://github.com/PrahaladVK/family-basket-infra)**.
 - **[Two-Factor Authentication](https://github.com/PrahaladVK/2-Factor-Authentication)** — a desktop TOTP app that works with Google Authenticator.
 
 ---
@@ -72,13 +73,21 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![APScheduler](https://img.shields.io/badge/APScheduler-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Cloud & Infrastructure**
+
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Networking & IoT**
 
@@ -97,7 +106,6 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
