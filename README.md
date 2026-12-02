@@ -21,8 +21,8 @@ Final year Computer Science student who likes building things close to the syste
 
 A lightweight alternative to Windows Defender, built in Rust without a kernel driver.
 
-[![Version](https://img.shields.io/badge/version-0.1.1-blue?style=flat-square)](https://github.com/PrahaladVK/rustshield/releases)
-[![Rust](https://img.shields.io/badge/rust-1.75%2B-orange?style=flat-square)](https://www.rust-lang.org/)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue?style=flat-square)](https://github.com/PrahaladVK/rustshield/releases/latest)
+[![Rust](https://img.shields.io/badge/rust-1.87%2B-orange?style=flat-square)](https://www.rust-lang.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey?style=flat-square)](https://microsoft.com/windows)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/PrahaladVK/rustshield/blob/main/LICENSE)
 
