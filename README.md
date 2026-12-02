@@ -2,7 +2,7 @@
 
 # Prahalad VK
 
-**Systems Programmer · Cybersecurity · B.Tech CSE 2026**  
+**Security · AI Systems · B.Tech CSE 2027**  
 MIT World Peace University, Pune
 
 </div>
@@ -11,7 +11,7 @@ MIT World Peace University, Pune
 
 ## About
 
-Final year Computer Science student focused on systems programming and endpoint security. I build low-level software where performance and correctness matter — currently working on a Windows antivirus engine written entirely in Rust.
+Final year Computer Science student who likes building things close to the system. Most of my time goes into security tools and machine learning projects, and right now I'm working on a Windows antivirus engine written entirely in Rust.
 
 ---
 
@@ -28,6 +28,13 @@ A lightweight alternative to Windows Defender, built in Rust without a kernel dr
 
 Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules → PE structural heuristics → ML/ONNX *(planned)*
 
+### Other things I've built
+
+- **[GridSentry](https://github.com/PrahaladVK/GridSentry)** — my capstone. Forecasts a building's electricity use with a GRU + XGBoost ensemble and flags anomalies with an autoencoder.
+- **[Hoax Detection System](https://github.com/PrahaladVK/Hoax-Detection-System)** — a fine-tuned DistilRoBERTa model plus a rule-based score for spotting fake or misleading news.
+- **[URL Categorizer](https://github.com/PrahaladVK/url_categorizer)** — checks URLs against live malware blocklists and falls back to a zero-shot transformer for unknown sites.
+- **[Two-Factor Authentication](https://github.com/PrahaladVK/2-Factor-Authentication)** — a desktop TOTP app that works with Google Authenticator.
+
 ---
 
 ## Skills
@@ -35,29 +42,53 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 **Languages**
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Frontend & GUI**
+**Machine Learning & Security**
 
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
+![Hugging Face Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![YARA-X](https://img.shields.io/badge/YARA--X-8B0000?style=for-the-badge)
+![TOTP](https://img.shields.io/badge/TOTP%20%2F%202FA-4B5563?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Backend, Web & Desktop**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Backend & Data**
+**Networking & Hardware**
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+**Game Development**
+
+![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+## Certifications
+
+HackerRank certified in Problem Solving, Python, Java and CSS (Basic), with every C and C++ challenge completed.
 
 ---
 
@@ -68,5 +99,7 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 ---
 
 <div align="center">
-<a href="mailto:YOUR_EMAIL@gmail.com">vkprahalad004@gmail.com</a>
+
+[Email](mailto:vkprahalad004@gmail.com) · [LinkedIn](https://linkedin.com/in/prahalad-krishnan-a972382b4) · [HackerRank](https://hackerrank.com/profile/PrahaladVK)
+
 </div>
