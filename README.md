@@ -19,12 +19,14 @@ Final year Computer Science student who likes building things close to the syste
 
 ### [RustShield](https://github.com/PrahaladVK/rustshield) — Windows Endpoint Security Engine
 
-A lightweight alternative to Windows Defender, built in Rust without a kernel driver.
+Free, lightweight virus protection for Windows, built in Rust without a kernel driver.
 
-[![Version](https://img.shields.io/badge/version-1.1.0-blue?style=flat-square)](https://github.com/PrahaladVK/rustshield/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.3.0-blue?style=flat-square)](https://github.com/PrahaladVK/rustshield/releases/latest)
 [![Rust](https://img.shields.io/badge/rust-1.87%2B-orange?style=flat-square)](https://www.rust-lang.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey?style=flat-square)](https://microsoft.com/windows)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/PrahaladVK/rustshield/blob/main/LICENSE)
+
+Real-time protection, quick, full and custom scans, and a locked-down quarantine, in a desktop app that installs with one setup and updates itself with signed updates.
 
 Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules → PE structural heuristics → ML/ONNX *(planned)*
 
