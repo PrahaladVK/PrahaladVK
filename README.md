@@ -32,11 +32,13 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 
 ### Other things I've built
 
-- **[GridSentry](https://github.com/PrahaladVK/GridSentry)** — my capstone. Forecasts a building's electricity use with a GRU + XGBoost ensemble and flags anomalies with an autoencoder.
-- **[Hoax Detection System](https://github.com/PrahaladVK/Hoax-Detection-System)** — a fine-tuned DistilRoBERTa model plus a rule-based score for spotting fake or misleading news.
+- **[GridSentry](https://github.com/PrahaladVK/GridSentry)** — my capstone. Forecasts a building's electricity use with a GRU + XGBoost ensemble and flags anomalies with a control chart and an autoencoder. Runs as a desktop app on Windows, macOS and Linux, with signed updates.
+- **[Hoax Detection System](https://github.com/PrahaladVK/Hoax-Detection-System)** — scores news text from 0 to 100 using clickbait and wording rules, writing quality and an optional web search for reputable sources.
 - **[URL Categorizer](https://github.com/PrahaladVK/url_categorizer)** — checks URLs against live malware blocklists and falls back to a zero-shot transformer for unknown sites.
 - **[Family Basket](https://github.com/PrahaladVK/family-basket)** — a shared family grocery list on Firebase and Cloudflare Workers, with tested Firestore security rules and encrypted push notifications. Its cloud setup is written in Terraform in **[family-basket-infra](https://github.com/PrahaladVK/family-basket-infra)**.
 - **[Two-Factor Authentication](https://github.com/PrahaladVK/2-Factor-Authentication)** — a desktop TOTP app that works with Google Authenticator.
+- **[Pokédex](https://github.com/PrahaladVK/Pokedex)** — an Expo app covering Generations 1 to 9 and Legends Z-A, with search, filters, favorites and side-by-side comparison, working offline.
+- **[BGP Configuration](https://github.com/PrahaladVK/BGP-Configuration)** — a Packet Tracer lab joining three autonomous systems with eBGP, plus a checker that simulates the route exchange.
 
 ---
 
@@ -77,6 +79,7 @@ Detection pipeline: exception whitelist → SHA-256 signatures → YARA-X rules 
 ![APScheduler](https://img.shields.io/badge/APScheduler-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
